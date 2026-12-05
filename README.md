@@ -76,14 +76,14 @@ Clone this repository into Codex's personal skills folder. The destination folde
 
 ```shell
 mkdir -p ~/.codex/skills
-git clone https://github.com/JiaqiChen-tju/codex-video-director.git ~/.codex/skills/video-director
+git clone https://github.com/Jackey-TJU/codex-video-director.git ~/.codex/skills/video-director
 ```
 
 **Windows PowerShell / Windows 版 PowerShell**
 
 ```powershell
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills" | Out-Null
-git clone https://github.com/JiaqiChen-tju/codex-video-director.git "$env:USERPROFILE\.codex\skills\video-director"
+git clone https://github.com/Jackey-TJU/codex-video-director.git "$env:USERPROFILE\.codex\skills\video-director"
 ```
 
 Start a new Codex conversation and type `$video-director` to use the Skill. If you have set a custom `CODEX_HOME`, put the `video-director` folder inside its `skills` folder instead.
